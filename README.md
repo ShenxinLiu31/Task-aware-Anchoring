@@ -1,4 +1,4 @@
-# Task-Aware Content Anchoring in Mobile AR: Individual vs. Collaborative Cognitive Performance Trade-offs
+# Task-Aware Content Anchoring in Mobile AR
 
 ## Overview
 This repository provides the source Unity project used in our paper for reproducing the AR prototype and interaction techniques.
